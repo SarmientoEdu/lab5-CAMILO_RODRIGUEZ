@@ -1,0 +1,92 @@
+/* Laboratorio #5: Estilizando la página de video con CSS3 */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Color de fondo general del sitio */
+
+body {
+  background-color: #f9f9f9;
+}
+ 
+/* PARTE 4 — SELECTORES DE CLASE */
+
+/* En styles.css, estiliza la clase .navbar para que sus enlaces se muestren en fila. */
+.navbar {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+}
+
+/* Estiliza la clase .nav-link (color, sin subrayado, negrita */ 
+.nav-link {
+  color: #1b2a4a;
+  text-decoration: none;
+  font-weight: bold;
+}
+ 
+ /* Agrega class="btn" al botón de "Suscribirse" y a los botones de tipo submit, y estilízalos */
+.btn {
+  background-color: #e8791a;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+ 
+ /* Agrega class="card" a cada <article> de video sugerido y da estilo a la tarjeta */
+ 
+.card {
+  margin-bottom: 12px;
+  padding: 8px;
+  border: 1px solid #dddddd;
+}
+ 
+/* Selectores de id (Parte 5) */
+/* Estiliza #video-player para centrarlo y darle un ancho máximo */
+#video-player {
+  max-width: 720px;
+  margin: 24px auto;
+}
+ 
+ /* Agrega id="sugeridos" al <aside> y dale un ancho fijo y un color de fondo distinto al del contenido principal */
+ 
+#sugeridos {
+  width: 300px;
+  background-color: #eef1f6;
+  padding: 12px;
+}
+ 
+ /* Agrega id="pie" al <footer> y dale un color de fondo oscuro con texto claro*/
+ 
+#pie {
+  background-color: #1b2a4a;
+  color: #ffffff;
+  padding: 16px;
+  text-align: center;
+}
+ 
+/* SELECTOR DE AGRUPACIÓN Y AJUSTES FINALES  */
+/* Identifica al menos dos selectores que compartan las mismas propiedades  */
+h1, h2, h3 {
+  font-family: Arial, sans-serif;
+  color: #1b2a4a;
+  margin-bottom: 8px;
+}
+ 
+ /* Agrupa también los estados de foco de los campos de formulario  */
+ 
+input[type="search"]:focus, textarea:focus {
+  outline: 2px solid #e8791a;
+}
+ 
+/* Da estilo final a las imágenes para que nunca se desborden de su contenedor  */ 
+ 
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
